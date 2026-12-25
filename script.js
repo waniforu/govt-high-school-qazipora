@@ -1,5 +1,5 @@
 let DATA=null,cur=0,filter='All';
-fetch('data.json?v=20261225c').then(r=>r.json()).then(d=>{DATA=d;render();});
+fetch('data.json?v=20261225d').then(r=>r.json()).then(d=>{DATA=d;render();});
 function render(){const d=DATA;
  document.getElementById('hero-img').src=window.GALLERY_IMAGES[21]||window.GALLERY_IMAGES[0];
  document.getElementById('hm-photo').src=window.HEADMASTER_IMG;
@@ -40,3 +40,7 @@ function enquiryText(){return `Admission Enquiry — Govt High School Qazipora%0
 document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();
  location.href='mailto:govthsqazipora@gmail.com?subject=Admission%20Enquiry&body='+enquiryText();});
 document.getElementById('wa-btn').onclick=()=>window.open('https://wa.me/919906471001?text='+enquiryText(),'_blank');
+
+const mb=document.getElementById('menu-btn'),nl=document.getElementById('nav-links');
+mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕ Close':'☰ Menu';});
+nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('open');mb.textContent='☰ Menu';mb.setAttribute('aria-expanded','false');}));
