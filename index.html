@@ -4,25 +4,67 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Govt High School Qazipora (PM SHRI) — Bandipora</title>
-<meta name="description" content="Official website of Govt High School Qazipora, PM SHRI school, Bandipora, Jammu and Kashmir.">
+<meta name="description" content="Official website of Govt High School Qazipora, a PM SHRI school at Qazipora, Bandipora, Jammu and Kashmir. Class 9th and 10th, ICT Labs, Beauty & Wellness, IT & Hardware.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="hero">
-  <p class="kicker">PM SHRI School • Bandipora, Jammu &amp; Kashmir</p>
-  <h1>Govt High School Qazipora</h1>
-  <p class="tagline">Learning • Discipline • Excellence</p>
-  <p>Classes 9th &amp; 10th • ICT Labs • Beauty &amp; Wellness • IT &amp; Hardware</p>
+<nav class="nav"><a class="brand" href="#top">HS Qazipora</a><div class="links">
+<a href="#about">About</a><a href="#academics">Academics</a><a href="#ict">ICT Labs</a><a href="#vocational">Vocational</a><a href="#activities">Activities</a><a href="#staff">Staff</a><a href="#gallery">Gallery</a><a href="#admissions">Admissions</a><a href="#contact">Contact</a>
+</div></nav>
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <p class="kicker">PM SHRI School • Bandipora, Jammu &amp; Kashmir</p>
+    <h1>Govt High School<br>Qazipora</h1>
+    <p class="tagline">Learning • Discipline • Excellence</p>
+    <p class="hero-sub">Class 9th &amp; 10th &nbsp;•&nbsp; ICT Labs &nbsp;•&nbsp; Beauty &amp; Wellness &nbsp;•&nbsp; IT &amp; Hardware</p>
+    <div class="hero-btns"><a class="btn" href="#admissions">Admissions</a><a class="btn ghost" href="#gallery">View Gallery</a></div>
+  </div>
 </header>
+<section class="stats" id="stats"></section>
 <main>
-  <section id="about"><h2>About</h2><p>Govt High School Qazipora is a PM SHRI government high school at Qazipora, Bandipora. Currently Class 9th and Class 10th are enrolled.</p></section>
-  <section id="academics"><h2>Academics</h2><ul><li>Class 9th and 10th</li><li>ICT Labs and smart classroom teaching</li><li>Vocational: Beauty &amp; Wellness</li><li>Vocational: IT &amp; Hardware</li><li>Internal assessments and Parent Teacher Meetings</li></ul></section>
-  <section id="activities"><h2>Activities</h2><ul id="activities-list"></ul></section>
-  <section id="staff"><h2>Teaching Staff</h2><div id="staff-list" class="grid"></div></section>
-  <section id="gallery"><h2>Gallery</h2><p>School gallery photos are published on the live website. Add photos to the <code>images/</code> folder and list them in <code>data.json</code>.</p><div id="gallery-list" class="grid"></div></section>
-  <section id="contact"><h2>Contact</h2><p>Email: <a href="mailto:govthsqazipora@gmail.com">govthsqazipora@gmail.com</a><br>Phone: <a href="tel:+919906471001">9906471001</a><br>UDISE+ Code: 01161404603</p></section>
+  <section id="about" class="card-section"><h2>About Our School</h2>
+    <p>Govt High School Qazipora is a PM SHRI government high school at Qazipora, Bandipora, Jammu and Kashmir, near the shores of Wular Lake. Currently <b>Class 9th and Class 10th</b> are enrolled.</p>
+    <p>Under PM SHRI, the school focuses on quality education, digital learning through ICT labs and smart classrooms, vocational skills, sports, Scouts and Guides, and holistic development of every student. UDISE+ Code: <b>01161404603</b>.</p>
+    <div class="headmaster"><img id="hm-photo" alt="Headmaster Mr. Gh Mohd Malla"><div><h3>Headmaster</h3><p><b>Mr. Gh Mohd Malla</b><br>Headmaster, Govt High School Qazipora</p></div></div>
+  </section>
+  <section id="academics" class="card-section"><h2>Academics</h2>
+    <div class="grid">
+      <div class="tile"><h3>Class 9th</h3><p>Foundation year for board preparation with regular internal assessments.</p></div>
+      <div class="tile"><h3>Class 10th</h3><p>JKBOSE board class with focused revision, tests and guidance.</p></div>
+      <div class="tile"><h3>Assessments</h3><p>Internal assessments and Holistic Progress Cards shared with parents.</p></div>
+      <div class="tile"><h3>Parent Teacher Meetings</h3><p>Regular PTMs to discuss progress, attendance and wellbeing.</p></div>
+    </div>
+  </section>
+  <section id="ict" class="card-section"><h2>ICT Labs &amp; Smart Classrooms</h2>
+    <p>Our ICT labs and smart classrooms bring lessons to life — including Class 10th Science topics such as <i>Transpiration in Plants</i> and <i>Effect of Adding Waste in the Environment</i>. Students learn computer skills, digital literacy and safe, responsible use of technology.</p>
+  </section>
+  <section id="vocational" class="card-section"><h2>Vocational Subjects</h2>
+    <div class="grid">
+      <div class="tile"><h3>Beauty &amp; Wellness</h3><p>Practical skills in beauty, grooming, hygiene and wellness — a pathway to self-employment and salon careers.</p></div>
+      <div class="tile"><h3>IT &amp; Hardware</h3><p>Computer hardware, electronics and IT skills — a pathway to technical jobs and further IT study.</p></div>
+    </div>
+  </section>
+  <section id="activities" class="card-section"><h2>Activities &amp; Achievements</h2><div id="activities-list" class="grid"></div></section>
+  <section id="staff" class="card-section"><h2>Teaching Staff</h2><div id="staff-list" class="grid"></div></section>
+  <section id="gallery" class="card-section"><h2>Photo Gallery</h2><p class="muted" id="gallery-count"></p><div id="gallery-list" class="gallery"></div></section>
+  <section id="admissions" class="card-section"><h2>Admissions</h2>
+    <p>Admissions are open for <b>Class 9th and Class 10th</b> as per School Education Department norms. Parents may visit the school office or contact us for admission dates, required documents and fee details.</p>
+    <p>Email: <a href="mailto:govthsqazipora@gmail.com">govthsqazipora@gmail.com</a> &nbsp;•&nbsp; Phone: <a href="tel:+919906471001">9906471001</a></p>
+  </section>
+  <section id="contact" class="card-section"><h2>Contact Us</h2>
+    <p><b>Govt High School Qazipora (PM SHRI)</b><br>Qazipora, Bandipora, Jammu and Kashmir<br>
+    Email: <a href="mailto:govthsqazipora@gmail.com">govthsqazipora@gmail.com</a><br>
+    Phone: <a href="tel:+919906471001">9906471001</a><br>UDISE+ Code: 01161404603</p>
+    <p class="muted">Official links: <a href="https://schooleducation.jk.gov.in" target="_blank" rel="noopener">School Education Dept. J&amp;K</a> • <a href="https://jkbose.nic.in" target="_blank" rel="noopener">JKBOSE</a> • <a href="https://pmshrischools.education.gov.in" target="_blank" rel="noopener">PM SHRI</a> • <a href="https://diksha.gov.in" target="_blank" rel="noopener">DIKSHA</a></p>
+    <p class="muted">Note: The private School Office (student database, fees and staff records) is kept securely in Muse for authorised staff only and is not part of this public website.</p>
+  </section>
 </main>
-<footer>Developed and Maintained by Attaulla Wani, Teacher, High School Qazipora</footer>
+<footer>
+  <p><b>Govt High School Qazipora (PM SHRI)</b> — Qazipora, Bandipora</p>
+  <p>Developed and Maintained by Attaulla Wani, Teacher, High School Qazipora</p>
+</footer>
+<div id="lightbox" hidden><button id="lb-close" aria-label="Close">×</button><img id="lb-img" alt=""><p id="lb-cap"></p></div>
+<script src="images-data.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
