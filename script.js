@@ -1,5 +1,5 @@
 let DATA=null,cur=0,filter='All';
-fetch('data.json?v=20261225g').then(r=>r.json()).then(d=>{DATA=d;render();});
+fetch('data.json?v=20261225h').then(r=>r.json()).then(d=>{DATA=d;render();});
 function render(){const d=DATA;
  document.getElementById('hero-img').src=window.GALLERY_IMAGES[21]||window.GALLERY_IMAGES[0];
  document.getElementById('hm-photo').src=window.HEADMASTER_IMG;
@@ -45,8 +45,30 @@ const mb=document.getElementById('menu-btn'),nl=document.getElementById('nav-lin
 mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕ Close':'☰ Menu';});
 nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('open');mb.textContent='☰ Menu';mb.setAttribute('aria-expanded','false');}));
 
-// School Office Login: password is never collected, stored or sent from this public page.
-document.getElementById('office-login').addEventListener('submit',e=>{e.preventDefault();
- document.getElementById('login-pass').value='';
- document.getElementById('login-msg').hidden=false;
- document.getElementById('login-msg').scrollIntoView({behavior:'smooth',block:'center'});});
+// School Office Login tabs + account request (no password is collected on this public page)
+function showLoginTab(which){
+  const login=which==='login';
+  document.getElementById('panel-login').hidden=!login;
+  document.getElementById('panel-create').hidden=login;
+  document.getElementById('tab-login').classList.toggle('on',login);
+  document.getElementById('tab-create').classList.toggle('on',!login);
+}
+function reqText(){return `School Office Account Request — Govt High School Qazipora%0AName: ${encodeURIComponent(document.getElementById('req-name').value)}%0AUsername desired: ${encodeURIComponent(document.getElementById('req-user').value)}%0APhone: ${encodeURIComponent(document.getElementById('req-phone').value)}%0ARole: ${encodeURIComponent(document.getElementById('req-role').value)}%0AMessage: ${encodeURIComponent(document.getElementById('req-msg-text').value)}`;}
+document.getElementById('req-wa').onclick=()=>window.open('https://wa.me/919906471001?text='+reqText(),'_blank');
+document.getElementById('req-mail').onclick=()=>{location.href='mailto:govthsqazipora@gmail.com?subject=School%20Office%20Account%20Request&body='+reqText();};
+document.getElementById('office-access-request').addEventListener('submit',e=>{
+  e.preventDefault();
+  const form=e.target;
+  const body=new URLSearchParams(new FormData(form)).toString();
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body})
+    .then(r=>{ if(!r.ok) throw new Error('form'); showReqSuccess(); })
+    .catch(()=>{ showReqSuccess(true); });
+});
+function showReqSuccess(fallback){
+  const m=document.getElementById('req-success');
+  m.hidden=false;
+  m.textContent=fallback?'✅ Almost done — please also tap Send on WhatsApp or Send by Email below so the school office receives your request.':'✅ Request sent. School office will approve and contact you.';
+  m.scrollIntoView({behavior:'smooth',block:'center'});
+}
+// If page opened directly at #login, make sure section is visible on mobile
+if(location.hash==='#login'){setTimeout(()=>document.getElementById('login').scrollIntoView(),300);}

@@ -168,3 +168,17 @@ footer p:last-child{font-weight:700;color:#fff;border-top:1px solid rgba(255,255
 .login-form input:focus{outline:3px solid rgba(217,119,6,.35);border-color:var(--saffron-bg)}
 .login-msg{margin-top:1rem;background:#e8f2e4;border:1px solid #b9d6ad;border-radius:10px;padding:1rem}
 @media(max-width:768px){.login-wrap{grid-template-columns:1fr}}
+
+/* login tabs + account request */
+#login{scroll-margin-top:90px}
+.login-tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin:0 0 1.2rem}
+.login-tab{flex:1 1 160px;padding:.9rem 1rem;border:2px solid var(--deep2);border-radius:12px;background:#fff;color:var(--deep2);font:inherit;font-weight:800;cursor:pointer}
+.login-tab.on{background:var(--deep2);color:#fff}
+.login-panel[hidden]{display:none!important}
+.login-big{display:block;text-align:center;font-size:1.08rem;padding:1rem 1.2rem;margin:1rem 0}
+.login-form select,.login-form textarea{width:100%;margin-top:.35rem;padding:.75rem .9rem;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.login-form select:focus,.login-form textarea:focus{outline:3px solid rgba(217,119,6,.35);border-color:var(--saffron-bg)}
+.req-msg{margin-top:1rem;background:#e8f2e4;border:1px solid #b9d6ad;border-radius:10px;padding:1rem;font-weight:700}
+.req-fallback{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.req-fallback .btn{flex:1 1 150px;text-align:center}
+@media(max-width:768px){#login{scroll-margin-top:110px}.login-tab{flex:1 1 100%}}
