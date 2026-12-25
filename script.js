@@ -1,5 +1,5 @@
 let DATA=null,cur=0,filter='All';
-fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;render();});
+fetch('data.json?v=20261225c').then(r=>r.json()).then(d=>{DATA=d;render();});
 function render(){const d=DATA;
  document.getElementById('hero-img').src=window.GALLERY_IMAGES[21]||window.GALLERY_IMAGES[0];
  document.getElementById('hm-photo').src=window.HEADMASTER_IMG;
