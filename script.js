@@ -1,5 +1,5 @@
 let DATA=null,cur=0,filter='All';
-fetch('data.json?v=20261225d').then(r=>r.json()).then(d=>{DATA=d;render();});
+fetch('data.json?v=20261225g').then(r=>r.json()).then(d=>{DATA=d;render();});
 function render(){const d=DATA;
  document.getElementById('hero-img').src=window.GALLERY_IMAGES[21]||window.GALLERY_IMAGES[0];
  document.getElementById('hm-photo').src=window.HEADMASTER_IMG;
@@ -44,3 +44,9 @@ document.getElementById('wa-btn').onclick=()=>window.open('https://wa.me/9199064
 const mb=document.getElementById('menu-btn'),nl=document.getElementById('nav-links');
 mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕ Close':'☰ Menu';});
 nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('open');mb.textContent='☰ Menu';mb.setAttribute('aria-expanded','false');}));
+
+// School Office Login: password is never collected, stored or sent from this public page.
+document.getElementById('office-login').addEventListener('submit',e=>{e.preventDefault();
+ document.getElementById('login-pass').value='';
+ document.getElementById('login-msg').hidden=false;
+ document.getElementById('login-msg').scrollIntoView({behavior:'smooth',block:'center'});});

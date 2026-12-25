@@ -2,7 +2,7 @@
 <title>Govt High School Qazipora (PM SHRI) — Bandipora</title>
 <meta name="description" content="Official website of Govt High School Qazipora, PM SHRI school, Bandipora. Class 9th & 10th, ICT Labs, Beauty & Wellness, IT & Hardware.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261225f"><style id="inline-css">
+<link rel="stylesheet" href="styles.css?v=20261225g"><style id="inline-css">
 /* Govt High School Qazipora — format v20261225e */
 :root{
 --bg:#f4f7f0;--surface:#ffffff;--green:#166534;--deep:#0f3d24;--deep2:#14532d;
@@ -159,11 +159,24 @@ footer p:last-child{font-weight:700;color:#fff;border-top:1px solid rgba(255,255
 .visit-counter .vc-label{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#fcd34d;font-weight:700}
 .visit-counter img{height:28px;width:auto;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.35)}
 @media(max-width:480px){.visit-counter img{height:26px}}
-</style><!-- format-v20261225e --></head><body id="top">
+
+/* school office login */
+.login-btn{background:var(--deep2)!important;color:#fff!important;font-weight:800!important;border:2px solid var(--saffron-bg)}
+.login-btn:hover{background:var(--deep)!important;color:#fff!important}
+.login-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:stretch}
+.login-card{background:linear-gradient(160deg,#0f3d24,#166534);color:#eef6ea;border-radius:var(--radius-sm);padding:1.6rem}
+.login-card h3{color:#fff}.login-card a{color:#fcd34d;font-weight:700}
+.login-form{border:1px solid var(--line);border-radius:var(--radius-sm);padding:1.6rem;background:#fcfdfa}
+.login-form label{display:block;font-weight:700;margin-bottom:1rem}
+.login-form input{width:100%;margin-top:.35rem;padding:.75rem .9rem;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.login-form input:focus{outline:3px solid rgba(217,119,6,.35);border-color:var(--saffron-bg)}
+.login-msg{margin-top:1rem;background:#e8f2e4;border:1px solid #b9d6ad;border-radius:10px;padding:1rem}
+@media(max-width:768px){.login-wrap{grid-template-columns:1fr}}
+</style><!-- format-v20261225g --></head><body id="top">
 <div class="topbar"><span>School Education Department · Jammu &amp; Kashmir</span><span>PM SHRI School · UDISE+ 01161404603</span>
-<button id="lang-btn" onclick="toggleLang()">اردو</button><a class="pill" href="#admissions">Admissions</a></div>
+<button id="lang-btn" onclick="toggleLang()">اردو</button><a class="pill" href="#admissions">Admissions</a><a class="pill" href="#login">School Office Login</a></div>
 <nav class="nav"><div class="nav-inner"><a class="brand" href="#top">HS Qazipora</a><button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰ Menu</button><div class="links" id="nav-links">
-<a href="#notices">Notices</a><a href="#about">About</a><a href="#pmshri">PM SHRI</a><a href="#academics">Academics</a><a href="#ict">ICT Labs</a><a href="#vocational">Vocational</a><a href="#achievements">Achievements</a><a href="#admissions">Admissions</a><a href="#gallery">Gallery</a><a href="#staff">Staff</a><a href="#digital">Digital Services</a><a href="#contact">Contact</a></div></div></nav>
+<a href="#notices">Notices</a><a href="#about">About</a><a href="#pmshri">PM SHRI</a><a href="#academics">Academics</a><a href="#ict">ICT Labs</a><a href="#vocational">Vocational</a><a href="#achievements">Achievements</a><a href="#admissions">Admissions</a><a href="#gallery">Gallery</a><a href="#staff">Staff</a><a href="#digital">Digital Services</a><a href="#contact">Contact</a><a class="login-btn" href="#login">🔐 School Office Login</a></div></div></nav>
 <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
 <header class="hero"><img id="hero-img" alt="Govt High School Qazipora students">
 <div class="hero-shade"></div><div class="hero-inner">
@@ -251,6 +264,20 @@ footer p:last-child{font-weight:700;color:#fff;border-top:1px solid rgba(255,255
 <a class="tile" href="https://www.education.gov.in" target="_blank" rel="noopener">Ministry of Education</a>
 <div class="tile">Downloads — notices and forms will be published here by the school office.</div></div></section>
 
+
+<section id="login" class="sec reveal"><h2>School Office Login</h2>
+<div class="login-wrap">
+<div class="login-card"><h3>For Authorized Staff Only</h3>
+<p>Admin, Teacher, Clerk and Viewer accounts are issued by the school office. Sign in to access the secure School Office.</p>
+<p><b>Request Access:</b> contact the school office at <a href="mailto:govthsqazipora@gmail.com">govthsqazipora@gmail.com</a> or <a href="tel:+919906471001">9906471001</a>.</p></div>
+<form class="login-form" id="office-login" autocomplete="off">
+<label>Username<input id="login-user" autocomplete="username" placeholder="Enter username"></label>
+<label>Password<input id="login-pass" type="password" autocomplete="current-password" placeholder="Enter password"></label>
+<button class="btn saffron" type="submit" style="width:100%">Login</button>
+<div class="login-msg" id="login-msg" hidden><p><b>Staff login opens in the secure School Office.</b> Please continue there to sign in with your issued account.</p>
+<p><a class="btn" href="https://muse.ai/s/govt-high-school-qazipora-wg756xruxu2xixk/hineLAxnxdv3hN_74dOwAM1hkAkFcLOnWjsODlZYSsM" target="_blank" rel="noopener">Open Secure School Office Login</a></p></div>
+</form></div></section>
+
 <section id="contact" class="sec reveal"><h2 data-en="Contact Us" data-ur="رابطہ کریں">Contact Us</h2>
 <p><b>Govt High School Qazipora (PM SHRI)</b><br>Qazipora, Bandipora, Jammu and Kashmir<br>
 Headmaster: Mr. Gh Mohd Malla<br>
@@ -261,11 +288,11 @@ Phone: <a href="tel:+919906471001">9906471001</a><br>UDISE+ Code: 01161404603</p
 </main>
 <footer><p class="urdu" dir="rtl">تعلیم • نظم و ضبط • عمدگی</p>
 <p><b>Govt High School Qazipora (PM SHRI)</b> — Qazipora, Bandipora</p>
-<p>Explore: <a href="#about">About</a> · <a href="#gallery">Gallery</a> · <a href="#staff">Staff</a> · <a href="#admissions">Admissions</a> · <a href="#contact">Contact</a></p>
+<p>Explore: <a href="#about">About</a> · <a href="#gallery">Gallery</a> · <a href="#staff">Staff</a> · <a href="#admissions">Admissions</a> · <a href="#contact">Contact</a> · <a href="#login">School Office Login</a></p>
 <p class="muted">Student/teacher figures: UDISE+ public record.</p>
 <div class="visit-counter"><span class="vc-label">👁 Website Visits</span><img src="https://hits.sh/govthsqazipora.netlify.app.svg?label=Website%20Visits&color=d97706&labelColor=0b3d2e" alt="Website visit counter" loading="eager"></div>
 <p>Developed and Maintained by Attaulla Wani, Teacher, High School Qazipora</p></footer>
 <div id="lightbox" hidden><button id="lb-close" aria-label="Close">×</button><button id="lb-prev">‹</button><img id="lb-img" alt=""><button id="lb-next">›</button><p id="lb-cap"></p></div>
-<script src="images-data-1.js?v=20261225f"></script><script src="images-data-2.js?v=20261225f"></script><script src="images-data-3.js?v=20261225f"></script>
-<script src="headmaster-data.js?v=20261225f"></script><script src="script.js?v=20261225f"></script>
+<script src="images-data-1.js?v=20261225g"></script><script src="images-data-2.js?v=20261225g"></script><script src="images-data-3.js?v=20261225g"></script>
+<script src="headmaster-data.js?v=20261225g"></script><script src="script.js?v=20261225g"></script>
 </body></html>
