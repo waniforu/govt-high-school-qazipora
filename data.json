@@ -1,272 +1,460 @@
 {
-  "school": {
-    "name": "Govt High School Qazipora",
-    "tagline": "Learning • Discipline • Excellence",
-    "udise": "01161404603",
-    "email": "govthsqazipora@gmail.com",
-    "phone": "9906471001",
-    "classes": [
-      "9th",
-      "10th"
-    ],
-    "address": "Qazipora, Bandipora, Jammu and Kashmir"
+ "school": {
+  "name": "Govt High School Qazipora",
+  "tagline": "Learning • Discipline • Excellence",
+  "udise": "01161404603",
+  "email": "govthsqazipora@gmail.com",
+  "phone": "9906471001",
+  "classes": [
+   "9th",
+   "10th"
+  ],
+  "address": "Qazipora, Bandipora, Jammu and Kashmir"
+ },
+ "stats": [
+  {
+   "value": 190,
+   "label": "Students (UDISE+)"
   },
-  "stats": [
-    {
-      "value": "190",
-      "label": "Students (UDISE+)"
-    },
-    {
-      "value": "26",
-      "label": "Teachers (UDISE+)"
-    },
-    {
-      "value": "7.3:1",
-      "label": "Student–Teacher Ratio"
-    },
-    {
-      "value": "9th & 10th",
-      "label": "Classes Enrolled"
-    }
-  ],
-  "activities": [
-    {
-      "title": "Bharat Scouts and Guides — Drill for Emergency",
-      "meta": "First aid, stretcher, rescue and CPR drill at HS Qazipora"
-    },
-    {
-      "title": "Activity under SEWA Parv",
-      "meta": "Service activities at HS Qazipora"
-    },
-    {
-      "title": "Sewa Parv Painting Competition",
-      "meta": "Chechtarnar, Bandipora"
-    },
-    {
-      "title": "Book Donations under SEWA PARV",
-      "meta": "HS Qazipora"
-    },
-    {
-      "title": "IEC Program — Nasha Mukt Abhiyan",
-      "meta": "18 September 2025 • Awareness on drug abuse"
-    },
-    {
-      "title": "Parent Teacher Meetings",
-      "meta": "Regular PTMs with parents"
-    },
-    {
-      "title": "Internal Assessments",
-      "meta": "Class 9th and 10th"
-    },
-    {
-      "title": "Yoga Sessions",
-      "meta": "Health and wellness"
-    },
-    {
-      "title": "Distribution of Holistic Progress Cards to Parents",
-      "meta": "HS Qazipora"
-    },
-    {
-      "title": "March Past Contingent",
-      "meta": "Bandipora"
-    }
-  ],
-  "staff": [
-    {
-      "name": "Mr. Gh Mohd Malla",
-      "designation": "Headmaster"
-    },
-    {
-      "name": "Mr. Qazi Mehraj-ud-Din",
-      "designation": "Master"
-    },
-    {
-      "name": "Mr. Mushtaq Hussain Bhat",
-      "designation": "Master"
-    },
-    {
-      "name": "Mr. Mohammad Shabir Bhat",
-      "designation": "Master"
-    },
-    {
-      "name": "Mtr. Gulshan Bano",
-      "designation": "Master"
-    },
-    {
-      "name": "Mr. Parvaiz Ahmad Haji",
-      "designation": "Teacher"
-    },
-    {
-      "name": "Mr. Abdul Samad Najar",
-      "designation": "Teacher"
-    },
-    {
-      "name": "Mtr. Mehboob-u-Nisa",
-      "designation": "Teacher"
-    },
-    {
-      "name": "Mtr. Yasmeena Arif",
-      "designation": "Teacher"
-    },
-    {
-      "name": "Mtr. Sakeena Mahajabeen",
-      "designation": "Teacher"
-    },
-    {
-      "name": "Mr. Tariq Hussain Lone",
-      "designation": "Teacher"
-    },
-    {
-      "name": "Mr. Attaullah Wani",
-      "designation": "Teacher"
-    },
-    {
-      "name": "Mr. Manzoor Ahmad Lone",
-      "designation": "PEM"
-    },
-    {
-      "name": "Mr. Nadeem Ahmad",
-      "designation": "REK"
-    },
-    {
-      "name": "Mtr. Nuzhat Parveen",
-      "designation": "Vocational Teacher",
-      "subject": "Beauty & Wellness"
-    },
-    {
-      "name": "Miss Tahleea Navid",
-      "designation": "Vocational Teacher",
-      "subject": "Electronics & Hardware"
-    }
-  ],
-  "gallery": [
-    {
-      "src": "images/photo-01.jpg",
-      "caption": "Headmaster Mr. Gh Mohd Malla"
-    },
-    {
-      "src": "images/photo-02.jpg",
-      "caption": "Teaching Staff — Govt High School Qazipora"
-    },
-    {
-      "src": "images/photo-03.jpg",
-      "caption": "ICT Lab in Action"
-    },
-    {
-      "src": "images/photo-04.jpg",
-      "caption": "Smart Classroom"
-    },
-    {
-      "src": "images/photo-05.jpg",
-      "caption": "Smart Classroom Teaching"
-    },
-    {
-      "src": "images/photo-06.jpg",
-      "caption": "Internal Assessments"
-    },
-    {
-      "src": "images/photo-07.jpg",
-      "caption": "Internal Assessments"
-    },
-    {
-      "src": "images/photo-08.jpg",
-      "caption": "Outdoor Assessment Activity"
-    },
-    {
-      "src": "images/photo-09.jpg",
-      "caption": "Outdoor Assessment Activity"
-    },
-    {
-      "src": "images/photo-10.jpg",
-      "caption": "Bharat Scouts and Guides — First Aid Drill"
-    },
-    {
-      "src": "images/photo-11.jpg",
-      "caption": "Bharat Scouts and Guides — Emergency Drill"
-    },
-    {
-      "src": "images/photo-12.jpg",
-      "caption": "Bharat Scouts and Guides — Rescue Drill"
-    },
-    {
-      "src": "images/photo-13.jpg",
-      "caption": "Book Donations under SEWA PARV"
-    },
-    {
-      "src": "images/photo-14.jpg",
-      "caption": "Book Donations under SEWA PARV"
-    },
-    {
-      "src": "images/photo-15.jpg",
-      "caption": "Sewa Parv Painting Competition — Chechtarnar, Bandipora"
-    },
-    {
-      "src": "images/photo-16.jpg",
-      "caption": "Drawing and Art Activity"
-    },
-    {
-      "src": "images/photo-17.jpg",
-      "caption": "Yoga Sessions"
-    },
-    {
-      "src": "images/photo-18.jpg",
-      "caption": "Yoga Sessions"
-    },
-    {
-      "src": "images/photo-19.jpg",
-      "caption": "Distribution of Holistic Progress Cards to Parents"
-    },
-    {
-      "src": "images/photo-20.jpg",
-      "caption": "Distribution of Holistic Progress Cards to Parents"
-    },
-    {
-      "src": "images/photo-21.jpg",
-      "caption": "Parent Teacher Meeting"
-    },
-    {
-      "src": "images/photo-22.jpg",
-      "caption": "IEC Program — Nasha Mukt Abhiyan"
-    },
-    {
-      "src": "images/photo-23.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-24.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-25.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-26.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-27.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-28.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-29.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-30.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-31.jpg",
-      "caption": "School Activity"
-    },
-    {
-      "src": "images/photo-32.jpg",
-      "caption": "School Activity"
-    }
-  ]
+  {
+   "value": 26,
+   "label": "Teachers (UDISE+)"
+  },
+  {
+   "value": "7.3:1",
+   "label": "Student-Teacher Ratio"
+  },
+  {
+   "value": "9th & 10th",
+   "label": "Classes Enrolled"
+  }
+ ],
+ "activities": [
+  {
+   "kind": "event",
+   "title": "Parent Teacher Meetings",
+   "meta": "HS Qazipora",
+   "body": "Regular Parent Teacher Meetings are held at HS Qazipora to discuss students' progress, attendance and overall development with parents."
+  },
+  {
+   "kind": "event",
+   "title": "Internal Assessments",
+   "meta": "HS Qazipora",
+   "body": "Internal assessments are conducted at HS Qazipora to track learning outcomes and support every student's progress."
+  },
+  {
+   "kind": "event",
+   "title": "Bharat Scouts and Guides — Drill for Emergency",
+   "meta": "HS Qazipora",
+   "body": "Students participated in a Bharat Scouts and Guides emergency drill, building preparedness, discipline and teamwork."
+  },
+  {
+   "kind": "event",
+   "title": "Activity under SEWA Parv",
+   "meta": "HS Qazipora",
+   "body": "HS Qazipora conducted activities under SEWA Parv with active student participation."
+  },
+  {
+   "kind": "achievement",
+   "title": "March Past Contingent — Bandipora",
+   "meta": "Bandipora",
+   "body": "The school contingent presented a disciplined march past with the school flag before dignitaries and officials at Bandipora."
+  },
+  {
+   "kind": "ict",
+   "title": "ICT Lab in Action",
+   "meta": "HS Qazipora",
+   "body": "Students learn computer skills through hands-on practical sessions in the school ICT Lab, including smart classroom teaching."
+  },
+  {
+   "kind": "event",
+   "title": "IEC Program — Nasha Mukt Abhiyan",
+   "meta": "18 September 2025 • HS Qazipora",
+   "body": "An IEC awareness program under Nasha Mukt Abhiyan sensitized students about drug abuse, peer pressure, legal consequences and healthy lifestyle choices."
+  },
+  {
+   "kind": "event",
+   "title": "Distribution of Holistic Progress Cards to Parents",
+   "meta": "HS Qazipora",
+   "body": "Holistic Progress Cards were distributed to parents, sharing students' overall progress and development."
+  },
+  {
+   "kind": "event",
+   "title": "Yoga Sessions",
+   "meta": "HS Qazipora",
+   "body": "Yoga sessions are conducted for students' physical fitness, concentration and well-being."
+  },
+  {
+   "kind": "event",
+   "title": "Book Donations under SEWA PARV",
+   "meta": "HS Qazipora",
+   "body": "Book donations were organised under SEWA PARV, encouraging reading and sharing knowledge among students."
+  },
+  {
+   "kind": "event",
+   "title": "Sewa Parv Painting Competition — Chechtarnar, Bandipora",
+   "meta": "Chechtarnar, Bandipora",
+   "body": "Students participated in the Sewa Parv painting competition at Chechtarnar, Bandipora."
+  }
+ ],
+ "staff": [
+  {
+   "name": "Mr. Gh Mohd Malla",
+   "designation": "Headmaster",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Qazi Mehraj-ud-Din",
+   "designation": "Master",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Mushtaq Hussain Bhat",
+   "designation": "Master",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Mohammad Shabir Bhat",
+   "designation": "Master",
+   "subject": ""
+  },
+  {
+   "name": "Mtr. Gulshan Bano",
+   "designation": "Master",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Parvaiz Ahmad Haji",
+   "designation": "Teacher",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Abdul Samad Najar",
+   "designation": "Teacher",
+   "subject": ""
+  },
+  {
+   "name": "Mtr. Mehboob-u-Nisa",
+   "designation": "Teacher",
+   "subject": ""
+  },
+  {
+   "name": "Mtr. Yasmeena Arif",
+   "designation": "Teacher",
+   "subject": ""
+  },
+  {
+   "name": "Mtr. Sakeena Mahajabeen",
+   "designation": "Teacher",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Tariq Hussain Lone",
+   "designation": "Teacher",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Attaullah Wani",
+   "designation": "Teacher",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Manzoor Ahmad Lone",
+   "designation": "PEM",
+   "subject": ""
+  },
+  {
+   "name": "Mr. Nadeem Ahmad",
+   "designation": "REK",
+   "subject": ""
+  },
+  {
+   "name": "Mtr. Nuzhat Parveen",
+   "designation": "Vocational Teacher",
+   "subject": "Beauty & Wellness"
+  },
+  {
+   "name": "Miss Tahleea Navid",
+   "designation": "Vocational Teacher",
+   "subject": "Electronics & Hardware"
+  }
+ ],
+ "gallery": [
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Book Donations under SEWA PARV at HS Qazipora",
+   "category": "SEWA Parv"
+  },
+  {
+   "caption": "Book Donations under SEWA PARV at HS Qazipora",
+   "category": "SEWA Parv"
+  },
+  {
+   "caption": "Book Donations under SEWA PARV at HS Qazipora",
+   "category": "SEWA Parv"
+  },
+  {
+   "caption": "Book Donations under SEWA PARV at HS Qazipora",
+   "category": "SEWA Parv"
+  },
+  {
+   "caption": "Art / painting activity at HS Qazipora",
+   "category": "Art"
+  },
+  {
+   "caption": "Art / painting activity at HS Qazipora",
+   "category": "Art"
+  },
+  {
+   "caption": "Art / painting activity at HS Qazipora",
+   "category": "Art"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "Bharat Scouts and Guides — first aid & emergency drill, HS Qazipora",
+   "category": "Scouts"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "Distribution of Holistic Progress Cards to Parents, HS Qazipora",
+   "category": "Parents"
+  },
+  {
+   "caption": "Distribution of Holistic Progress Cards to Parents, HS Qazipora",
+   "category": "Parents"
+  },
+  {
+   "caption": "Distribution of Holistic Progress Cards to Parents, HS Qazipora",
+   "category": "Parents"
+  },
+  {
+   "caption": "ICT Lab / smart classroom teaching at HS Qazipora",
+   "category": "ICT Lab"
+  },
+  {
+   "caption": "ICT Lab / smart classroom teaching at HS Qazipora",
+   "category": "ICT Lab"
+  },
+  {
+   "caption": "ICT Lab / smart classroom teaching at HS Qazipora",
+   "category": "ICT Lab"
+  },
+  {
+   "caption": "IEC Program — Nasha Mukt Abhiyan at HS Qazipora",
+   "category": "Awareness"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Internal assessment at HS Qazipora",
+   "category": "Academics"
+  },
+  {
+   "caption": "Art / painting activity at HS Qazipora",
+   "category": "Art"
+  },
+  {
+   "caption": "Parent Teacher Meeting at HS Qazipora",
+   "category": "Parents"
+  },
+  {
+   "caption": "ICT Lab / smart classroom teaching at HS Qazipora",
+   "category": "ICT Lab"
+  },
+  {
+   "caption": "ICT Lab / smart classroom teaching at HS Qazipora",
+   "category": "ICT Lab"
+  },
+  {
+   "caption": "ICT Lab / smart classroom teaching at HS Qazipora",
+   "category": "ICT Lab"
+  },
+  {
+   "caption": "Teaching Staff — Govt High School Qazipora, Bandipora",
+   "category": "Staff"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "School life at Govt High School Qazipora",
+   "category": "School Life"
+  },
+  {
+   "caption": "Yoga session at Govt High School Qazipora",
+   "category": "Yoga"
+  },
+  {
+   "caption": "Yoga session at Govt High School Qazipora",
+   "category": "Yoga"
+  },
+  {
+   "caption": "Yoga session at Govt High School Qazipora",
+   "category": "Yoga"
+  },
+  {
+   "caption": "Yoga session at Govt High School Qazipora",
+   "category": "Yoga"
+  },
+  {
+   "caption": "Yoga session at Govt High School Qazipora",
+   "category": "Yoga"
+  },
+  {
+   "caption": "Yoga session at Govt High School Qazipora",
+   "category": "Yoga"
+  }
+ ]
 }

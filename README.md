@@ -1,22 +1,12 @@
 # Govt High School Qazipora
 
-Official public website of **Govt High School Qazipora (PM SHRI)**, Bandipora, Jammu and Kashmir.
+Public website of **Govt High School Qazipora (PM SHRI)**, Bandipora, Jammu and Kashmir.
 Live: https://waniforu.github.io/govt-high-school-qazipora/
 
-- Classes currently enrolled: 9th and 10th
-- Vocational subjects: Beauty & Wellness, IT & Hardware
-- ICT Labs and smart classrooms
-- Email: govthsqazipora@gmail.com
-- Phone: 9906471001
-- UDISE+ Code: 01161404603
+- Classes 9th & 10th · ICT Labs · Beauty & Wellness · IT & Hardware
+- 69-photo gallery, 16 staff, activities, admissions enquiry (email/WhatsApp), English/Urdu toggle
+- Email: govthsqazipora@gmail.com · Phone: 9906471001 · UDISE+ 01161404603
 
 Developed and Maintained by Attaulla Wani, Teacher, High School Qazipora.
 
-## Files
-- `index.html`, `styles.css`, `script.js` — website
-- `data.json` — staff, activities, stats
-- `images-data.js` — gallery photos (compressed, embedded)
-- `images/` — gallery photo files
-
-## Note
-Public website code only. Student, fee and private staff records stay in the private School Office in Muse and are never stored in this public repository.
+Public snapshot only: student, fee and private School Office records stay in Muse and are never stored here.

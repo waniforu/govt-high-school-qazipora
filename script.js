@@ -1,14 +1,42 @@
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-fetch('data.json').then(r=>r.json()).then(d=>{
-  document.getElementById('stats').innerHTML=d.stats.map(s=>`<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join('');
-  document.getElementById('activities-list').innerHTML=d.activities.map(a=>`<div class="tile"><b>${esc(a.title)}</b><span class="muted">${esc(a.meta)}</span></div>`).join('');
-  document.getElementById('staff-list').innerHTML=d.staff.map(s=>`<div class="tile"><b>${esc(s.name)}</b>${esc(s.designation)}${s.subject?' • '+esc(s.subject):''}</div>`).join('');
-  const g=window.GALLERY||[];
-  document.getElementById('gallery-count').textContent=g.length+' photos from school activities';
-  document.getElementById('gallery-list').innerHTML=g.map((p,i)=>`<figure data-i="${i}"><img loading="lazy" src="${p.src}" alt="${esc(p.caption)}"><figcaption>${esc(p.caption)}</figcaption></figure>`).join('');
-  if(g.length)document.getElementById('hm-photo').src=g[0].src;
-  const lb=document.getElementById('lightbox'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
-  document.querySelectorAll('#gallery-list figure').forEach(f=>f.addEventListener('click',()=>{const p=g[+f.dataset.i];img.src=p.src;cap.textContent=p.caption;lb.hidden=false;}));
-  document.getElementById('lb-close').addEventListener('click',()=>lb.hidden=true);
-  lb.addEventListener('click',e=>{if(e.target===lb)lb.hidden=true;});
-}).catch(e=>console.error(e));
+let DATA=null,cur=0,filter='All';
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;render();});
+function render(){const d=DATA;
+ document.getElementById('hero-img').src=window.GALLERY_IMAGES[21]||window.GALLERY_IMAGES[0];
+ document.getElementById('hm-photo').src=window.HEADMASTER_IMG;
+ const tick=d.activities.map(a=>a.title).join('  ✦  ');
+ document.getElementById('ticker').textContent=tick+'  ✦  '+tick;
+ document.getElementById('stats').innerHTML='<div class="stat"><b>70+</b>Years · Est. 1956</div>'+d.stats.map(s=>`<div class="stat"><b>${s.value}</b>${s.label}</div>`).join('');
+ const card=a=>`<div class="tile"><p class="meta">${a.meta}</p><h3>${a.title}</h3><p>${a.body}</p></div>`;
+ document.getElementById('events').innerHTML=d.activities.filter(a=>a.kind==='event').map(card).join('');
+ document.getElementById('ach-list').innerHTML=d.activities.filter(a=>a.kind==='achievement').map(card).join('');
+ document.getElementById('ict-activity').innerHTML=d.activities.filter(a=>a.kind==='ict').map(card).join('');
+ const pm=['Modern Infrastructure','Digital Learning','ICT & Smart Classrooms','Vocational Skills','Holistic Development','Sports & Yoga','Green & Clean Campus','Community Participation'];
+ document.getElementById('pmshri-cards').innerHTML=pm.map(x=>`<div class="tile"><h3>${x}</h3><p>PM SHRI exemplar school standards at HS Qazipora.</p></div>`).join('');
+ renderStaff('');renderGallery();
+ const cats=['All',...new Set(d.gallery.map(g=>g.category))];
+ document.getElementById('filters').innerHTML=cats.map(c=>`<button class="${c===filter?'on':''}" onclick="setFilter('${c}')">${c}</button>`).join('');
+ const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')));
+ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+function setFilter(c){filter=c;render();}
+function renderGallery(){const items=DATA.gallery.map((g,i)=>({...g,i})).filter(g=>filter==='All'||g.category===filter);
+ document.getElementById('gallery-count').textContent=DATA.gallery.length+' photos · showing '+items.length;
+ document.getElementById('gallery-list').innerHTML=items.map(g=>`<figure onclick="openLB(${g.i})"><img loading="lazy" src="${window.GALLERY_IMAGES[g.i]}" alt="${g.caption}"><figcaption>${g.caption}</figcaption></figure>`).join('');}
+function renderStaff(q){document.getElementById('staff-list').innerHTML=DATA.staff.filter(s=>s.name.toLowerCase().includes(q)).map(s=>{
+ const ini=s.name.replace(/^(Mr\.|Mtr\.|Miss)\s*/,'').split(' ').map(w=>w[0]).slice(0,2).join('');
+ return `<div class="tile"><div class="avatar">${ini}</div><h3>${s.name}</h3><p>${s.designation}${s.subject?' · '+s.subject:''}</p></div>`}).join('');}
+document.getElementById('staff-search').addEventListener('input',e=>renderStaff(e.target.value.toLowerCase()));
+function openLB(i){cur=i;showLB();document.getElementById('lightbox').hidden=false;}
+function showLB(){document.getElementById('lb-img').src=window.GALLERY_IMAGES[cur];
+ document.getElementById('lb-cap').textContent=(cur+1)+' / '+DATA.gallery.length+' — '+DATA.gallery[cur].caption;}
+document.getElementById('lb-close').onclick=()=>document.getElementById('lightbox').hidden=true;
+document.getElementById('lb-next').onclick=()=>{cur=(cur+1)%DATA.gallery.length;showLB();};
+document.getElementById('lb-prev').onclick=()=>{cur=(cur-1+DATA.gallery.length)%DATA.gallery.length;showLB();};
+let urdu=false;
+function toggleLang(){urdu=!urdu;document.documentElement.lang=urdu?'ur':'en';
+ document.querySelectorAll('[data-en]').forEach(el=>el.textContent=urdu?el.dataset.ur:el.dataset.en);
+ document.getElementById('lang-btn').textContent=urdu?'English':'اردو';}
+function enquiryText(){return `Admission Enquiry — Govt High School Qazipora%0AName: ${encodeURIComponent(document.getElementById('f-name').value)}%0APhone: ${encodeURIComponent(document.getElementById('f-phone').value)}%0AClass: ${encodeURIComponent(document.getElementById('f-class').value)}%0AQuestion: ${encodeURIComponent(document.getElementById('f-q').value)}`;}
+document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();
+ location.href='mailto:govthsqazipora@gmail.com?subject=Admission%20Enquiry&body='+enquiryText();});
+document.getElementById('wa-btn').onclick=()=>window.open('https://wa.me/919906471001?text='+enquiryText(),'_blank');
