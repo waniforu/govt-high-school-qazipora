@@ -303,7 +303,8 @@ footer p:last-child{font-weight:700;color:#fff;border-top:1px solid rgba(255,255
 <label>Phone Number<input required name="phone" id="req-phone" type="tel" autocomplete="tel" placeholder="Your mobile number"></label>
 <label>Role<select name="role" id="req-role"><option>Teacher</option><option>Clerk</option><option>Viewer</option></select></label>
 <label>Message<textarea name="message" id="req-msg-text" rows="3" placeholder="Any message for the school office (optional)"></textarea></label>
-<button class="btn saffron" type="submit" style="width:100%">Send Account Request</button>
+<button class="btn saffron" type="button" id="req-wa-main" style="width:100%">✅ Send Account Request on WhatsApp</button>
+<button class="btn" type="submit" style="width:100%;margin-top:.6rem">Send Request Form</button>
 <div class="req-msg" id="req-success" hidden>✅ Request sent. School office will approve and contact you.</div>
 <div class="req-fallback">
 <button class="btn" type="button" id="req-wa">Send on WhatsApp</button>

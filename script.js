@@ -54,6 +54,7 @@ function showLoginTab(which){
   document.getElementById('tab-create').classList.toggle('on',!login);
 }
 function reqText(){return `School Office Account Request — Govt High School Qazipora%0AName: ${encodeURIComponent(document.getElementById('req-name').value)}%0AUsername desired: ${encodeURIComponent(document.getElementById('req-user').value)}%0APhone: ${encodeURIComponent(document.getElementById('req-phone').value)}%0ARole: ${encodeURIComponent(document.getElementById('req-role').value)}%0AMessage: ${encodeURIComponent(document.getElementById('req-msg-text').value)}`;}
+document.getElementById('req-wa-main').onclick=()=>window.open('https://wa.me/919906471001?text='+reqText(),'_blank');
 document.getElementById('req-wa').onclick=()=>window.open('https://wa.me/919906471001?text='+reqText(),'_blank');
 document.getElementById('req-mail').onclick=()=>{location.href='mailto:govthsqazipora@gmail.com?subject=School%20Office%20Account%20Request&body='+reqText();};
 document.getElementById('office-access-request').addEventListener('submit',e=>{
