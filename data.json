@@ -1,0 +1,34 @@
+{
+  "school": {"name":"Govt High School Qazipora","udise":"01161404603","email":"govthsqazipora@gmail.com","phone":"9906471001","classes":["9th","10th"]},
+  "activities": [
+    {"title":"Bharat Scouts and Guides — Drill for Emergency","meta":"HS Qazipora"},
+    {"title":"Activity under SEWA Parv","meta":"HS Qazipora"},
+    {"title":"Sewa Parv Painting Competition","meta":"Chechtarnar, Bandipora"},
+    {"title":"Book Donations under SEWA PARV","meta":"HS Qazipora"},
+    {"title":"IEC Program — Nasha Mukt Abhiyan","meta":"18 September 2025"},
+    {"title":"Parent Teacher Meetings","meta":"HS Qazipora"},
+    {"title":"Internal Assessments","meta":"HS Qazipora"},
+    {"title":"Yoga Sessions","meta":"HS Qazipora"},
+    {"title":"Distribution of Holistic Progress Cards to Parents","meta":"HS Qazipora"},
+    {"title":"March Past Contingent","meta":"Bandipora"}
+  ],
+  "staff": [
+    {"name":"Mr. Gh Mohd Malla","designation":"Headmaster"},
+    {"name":"Mr. Qazi Mehraj-ud-Din","designation":"Master"},
+    {"name":"Mr. Mushtaq Hussain Bhat","designation":"Master"},
+    {"name":"Mr. Mohammad Shabir Bhat","designation":"Master"},
+    {"name":"Mtr. Gulshan Bano","designation":"Master"},
+    {"name":"Mr. Parvaiz Ahmad Haji","designation":"Teacher"},
+    {"name":"Mr. Abdul Samad Najar","designation":"Teacher"},
+    {"name":"Mtr. Mehboob-u-Nisa","designation":"Teacher"},
+    {"name":"Mtr. Yasmeena Arif","designation":"Teacher"},
+    {"name":"Mtr. Sakeena Mahajabeen","designation":"Teacher"},
+    {"name":"Mr. Tariq Hussain Lone","designation":"Teacher"},
+    {"name":"Mr. Attaullah Wani","designation":"Teacher"},
+    {"name":"Mr. Manzoor Ahmad Lone","designation":"PEM"},
+    {"name":"Mr. Nadeem Ahmad","designation":"REK"},
+    {"name":"Mtr. Nuzhat Parveen","designation":"Vocational Teacher","subject":"Beauty & Wellness"},
+    {"name":"Miss Tahleea Navid","designation":"Vocational Teacher","subject":"Electronics & Hardware"}
+  ],
+  "gallery": []
+}
