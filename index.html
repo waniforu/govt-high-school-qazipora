@@ -2,7 +2,7 @@
 <title>Govt High School Qazipora (PM SHRI) — Bandipora</title>
 <meta name="description" content="Official website of Govt High School Qazipora, PM SHRI school, Bandipora. Class 9th & 10th, ICT Labs, Beauty & Wellness, IT & Hardware.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261225h"><style id="inline-css">
+<link rel="stylesheet" href="styles.css?v=20261225j"><style id="inline-css">
 /* Govt High School Qazipora — format v20261225e */
 :root{
 --bg:#f4f7f0;--surface:#ffffff;--green:#166534;--deep:#0f3d24;--deep2:#14532d;
@@ -186,7 +186,7 @@ footer p:last-child{font-weight:700;color:#fff;border-top:1px solid rgba(255,255
 .req-fallback{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
 .req-fallback .btn{flex:1 1 150px;text-align:center}
 @media(max-width:768px){#login{scroll-margin-top:110px}.login-tab{flex:1 1 100%}}
-</style><!-- format-v20261225h --></head><body id="top">
+.stu-card{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:.7rem 0;background:#fcfdfa}.stu-card summary{cursor:pointer;font-weight:800}.stu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.4rem;margin-top:.7rem;font-size:.95rem}</style><!-- format-v20261225h --></head><body id="top">
 <div class="topbar"><span>School Education Department · Jammu &amp; Kashmir</span><span>PM SHRI School · UDISE+ 01161404603</span>
 <button id="lang-btn" onclick="toggleLang()">اردو</button><a class="pill" href="#admissions">Admissions</a><a class="pill" href="#login">School Office Login</a></div>
 <nav class="nav"><div class="nav-inner"><a class="brand" href="#top">HS Qazipora</a><button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰ Menu</button><div class="links" id="nav-links">
@@ -284,33 +284,48 @@ footer p:last-child{font-weight:700;color:#fff;border-top:1px solid rgba(255,255
 <button type="button" class="login-tab on" id="tab-login" onclick="showLoginTab('login')">🔐 Staff Login</button>
 <button type="button" class="login-tab" id="tab-create" onclick="showLoginTab('create')">➕ Create Account</button>
 </div>
+<div id="office-status" class="login-msg" hidden></div>
 
 <div class="login-panel" id="panel-login">
-<div class="login-card"><h3>For Authorized Staff Only</h3>
-<p>Admin, Teacher, Clerk and Viewer accounts are issued by the school office. Tap the button below to sign in.</p>
-<a class="btn saffron login-big" href="https://muse.ai/s/govt-high-school-qazipora-wg756xruxu2xixk/hineLAxnxdv3hN_74dOwAM1hkAkFcLOnWjsODlZYSsM" target="_blank" rel="noopener">🔐 Open School Office Login</a>
-<p>New staff member? Tap <b>Create Account</b> above to request your account.</p></div>
+<form class="login-form" id="office-login-form">
+<h3>For Authorized Staff Only</h3>
+<label>Email<input required type="email" id="login-email" autocomplete="email" placeholder="Your email"></label>
+<label>Password<input required type="password" id="login-password" autocomplete="current-password" placeholder="Your password"></label>
+<button class="btn saffron" type="submit" style="width:100%">🔐 Login</button>
+<p class="muted">New staff member? Tap <b>Create Account</b> above. Accounts are approved by the school office.</p>
+</form>
 </div>
 
 <div class="login-panel" id="panel-create" hidden>
-<form class="login-form" id="office-access-request" name="office-access-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="office-access-request">
-<p hidden><label>Do not fill this: <input name="bot-field"></label></p>
-<h3>Create Account / Request Access</h3>
-<p class="muted">Fill this form and the school office will approve your account and contact you. Please do not write any password here.</p>
-<label>Full Name<input required name="full-name" id="req-name" autocomplete="name" placeholder="Your full name"></label>
-<label>Username Desired<input required name="username" id="req-user" autocomplete="off" placeholder="e.g. attaulla"></label>
-<label>Phone Number<input required name="phone" id="req-phone" type="tel" autocomplete="tel" placeholder="Your mobile number"></label>
-<label>Role<select name="role" id="req-role"><option>Teacher</option><option>Clerk</option><option>Viewer</option></select></label>
-<label>Message<textarea name="message" id="req-msg-text" rows="3" placeholder="Any message for the school office (optional)"></textarea></label>
-<button class="btn saffron" type="button" id="req-wa-main" style="width:100%">✅ Send Account Request on WhatsApp</button>
-<button class="btn" type="submit" style="width:100%;margin-top:.6rem">Send Request Form</button>
-<div class="req-msg" id="req-success" hidden>✅ Request sent. School office will approve and contact you.</div>
-<div class="req-fallback">
-<button class="btn" type="button" id="req-wa">Send on WhatsApp</button>
-<button class="btn" type="button" id="req-mail">Send by Email</button>
-</div>
+<form class="login-form" id="office-signup-form">
+<h3>Create Account</h3>
+<label>Full Name<input required id="su-name" autocomplete="name" placeholder="Your full name"></label>
+<label>Username<input required id="su-user" autocomplete="off" placeholder="e.g. attaulla"></label>
+<label>Email<input required type="email" id="su-email" autocomplete="email" placeholder="Your email"></label>
+<label>Phone Number<input id="su-phone" type="tel" autocomplete="tel" placeholder="Your mobile number"></label>
+<label>Role<select id="su-role"><option>Teacher</option><option>Clerk</option><option>Viewer</option><option>Admin</option></select></label>
+<label>Password<input required type="password" id="su-password" autocomplete="new-password" minlength="8" placeholder="Minimum 8 characters"></label>
+<button class="btn saffron" type="submit" style="width:100%">➕ Create Account</button>
+<p class="muted">After creating your account, please wait for school office approval, then login.</p>
 </form>
+</div>
+
+<div id="office-app" hidden>
+<div class="login-card"><h3 id="office-welcome">School Office</h3><p id="office-role"></p>
+<button class="btn saffron" type="button" id="office-logout">Logout</button></div>
+<div id="office-pending" class="login-msg" hidden>⏳ Your account is awaiting school office approval. Student database will open after approval.</div>
+<div id="students-panel" hidden>
+<h3>Student Database</h3>
+<p id="students-count" class="muted"></p>
+<div class="login-form">
+<label>Search<input id="stu-search" placeholder="Name, PEN, father name..."></label>
+<label>Class<select id="stu-class"><option value="">All Classes</option><option value="9">Class 9th</option><option value="10">Class 10th</option></select></label>
+<label>Section<select id="stu-section"><option value="">All Sections</option><option>A</option><option>B</option><option>C</option></select></label>
+<button class="btn" type="button" id="stu-export">⬇ Export CSV</button>
+</div>
+<div id="students-list"></div>
+</div>
+<div id="admin-panel" hidden><h3>Approve Staff Accounts</h3><div id="profiles-list"></div></div>
 </div>
 </section>
 
@@ -329,6 +344,6 @@ Phone: <a href="tel:+919906471001">9906471001</a><br>UDISE+ Code: 01161404603</p
 <div class="visit-counter"><span class="vc-label">👁 Website Visits</span><img src="https://hits.sh/govthsqazipora.netlify.app.svg?label=Website%20Visits&color=d97706&labelColor=0b3d2e" alt="Website visit counter" loading="eager"></div>
 <p>Developed and Maintained by Attaulla Wani, Teacher, High School Qazipora</p></footer>
 <div id="lightbox" hidden><button id="lb-close" aria-label="Close">×</button><button id="lb-prev">‹</button><img id="lb-img" alt=""><button id="lb-next">›</button><p id="lb-cap"></p></div>
-<script src="images-data-1.js?v=20261225h"></script><script src="images-data-2.js?v=20261225h"></script><script src="images-data-3.js?v=20261225h"></script>
-<script src="headmaster-data.js?v=20261225h"></script><script src="script.js?v=20261225h"></script>
+<script src="images-data-1.js?v=20261225j"></script><script src="images-data-2.js?v=20261225j"></script><script src="images-data-3.js?v=20261225j"></script>
+<script src="headmaster-data.js?v=20261225j"></script><script src="script.js?v=20261225j"></script><script src="office.js?v=20261225j"></script>
 </body></html>

@@ -1,0 +1,8 @@
+{
+  "name": "govt-high-school-qazipora",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/database": "^2.0.6"
+  }
+}
