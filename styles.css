@@ -100,6 +100,7 @@ form .btns{justify-content:flex-start;margin-top:.2rem}
 #staff-search{max-width:400px;margin-bottom:1.1rem}
 #staff-list .tile{align-items:center;text-align:center}
 .avatar{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--green),var(--deep));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.25rem;margin-bottom:.4rem;flex:none}
+.staff-photo{width:96px;height:120px;object-fit:cover;object-position:top center;border-radius:14px;border:3px solid var(--green);margin-bottom:.5rem;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
 .links-grid a.tile{min-height:76px}
 /* footer */
 footer{background:var(--deep);color:#e8f2e4;text-align:center;padding:2.8rem 1.25rem 2.2rem;line-height:1.7}

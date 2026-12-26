@@ -1,5 +1,5 @@
 let DATA=null,cur=0,filter='All';
-fetch('data.json?v=20261225h').then(r=>r.json()).then(d=>{DATA=d;render();});
+fetch('data.json?v=20261226b').then(r=>r.json()).then(d=>{DATA=d;render();});
 function render(){const d=DATA;
  document.getElementById('hero-img').src=window.GALLERY_IMAGES[21]||window.GALLERY_IMAGES[0];
  document.getElementById('hm-photo').src=window.HEADMASTER_IMG;
@@ -24,7 +24,9 @@ function renderGallery(){const items=DATA.gallery.map((g,i)=>({...g,i})).filter(
  document.getElementById('gallery-list').innerHTML=items.map(g=>`<figure onclick="openLB(${g.i})"><img loading="lazy" src="${window.GALLERY_IMAGES[g.i]}" alt="${g.caption}"><figcaption>${g.caption}</figcaption></figure>`).join('');}
 function renderStaff(q){document.getElementById('staff-list').innerHTML=DATA.staff.filter(s=>s.name.toLowerCase().includes(q)).map(s=>{
  const ini=s.name.replace(/^(Mr\.|Mtr\.|Miss)\s*/,'').split(' ').map(w=>w[0]).slice(0,2).join('');
- return `<div class="tile"><div class="avatar">${ini}</div><h3>${s.name}</h3><p>${s.designation}${s.subject?' · '+s.subject:''}</p></div>`}).join('');}
+ const photo=(window.STAFF_PHOTOS||{})[s.name];
+ const pic=photo?`<img class="staff-photo" loading="lazy" src="${photo}" alt="${s.name}">`:`<div class="avatar">${ini}</div>`;
+ return `<div class="tile">${pic}<h3>${s.name}</h3><p>${s.designation}${s.subject?' · '+s.subject:''}</p></div>`}).join('');}
 document.getElementById('staff-search').addEventListener('input',e=>renderStaff(e.target.value.toLowerCase()));
 function openLB(i){cur=i;showLB();document.getElementById('lightbox').hidden=false;}
 function showLB(){document.getElementById('lb-img').src=window.GALLERY_IMAGES[cur];
@@ -45,31 +47,4 @@ const mb=document.getElementById('menu-btn'),nl=document.getElementById('nav-lin
 mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕ Close':'☰ Menu';});
 nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('open');mb.textContent='☰ Menu';mb.setAttribute('aria-expanded','false');}));
 
-// School Office Login tabs + account request (no password is collected on this public page)
-function showLoginTab(which){
-  const login=which==='login';
-  document.getElementById('panel-login').hidden=!login;
-  document.getElementById('panel-create').hidden=login;
-  document.getElementById('tab-login').classList.toggle('on',login);
-  document.getElementById('tab-create').classList.toggle('on',!login);
-}
-function reqText(){return `School Office Account Request — Govt High School Qazipora%0AName: ${encodeURIComponent(document.getElementById('req-name').value)}%0AUsername desired: ${encodeURIComponent(document.getElementById('req-user').value)}%0APhone: ${encodeURIComponent(document.getElementById('req-phone').value)}%0ARole: ${encodeURIComponent(document.getElementById('req-role').value)}%0AMessage: ${encodeURIComponent(document.getElementById('req-msg-text').value)}`;}
-document.getElementById('req-wa-main').onclick=()=>window.open('https://wa.me/919906471001?text='+reqText(),'_blank');
-document.getElementById('req-wa').onclick=()=>window.open('https://wa.me/919906471001?text='+reqText(),'_blank');
-document.getElementById('req-mail').onclick=()=>{location.href='mailto:govthsqazipora@gmail.com?subject=School%20Office%20Account%20Request&body='+reqText();};
-document.getElementById('office-access-request').addEventListener('submit',e=>{
-  e.preventDefault();
-  const form=e.target;
-  const body=new URLSearchParams(new FormData(form)).toString();
-  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body})
-    .then(r=>{ if(!r.ok) throw new Error('form'); showReqSuccess(); })
-    .catch(()=>{ showReqSuccess(true); });
-});
-function showReqSuccess(fallback){
-  const m=document.getElementById('req-success');
-  m.hidden=false;
-  m.textContent=fallback?'✅ Almost done — please also tap Send on WhatsApp or Send by Email below so the school office receives your request.':'✅ Request sent. School office will approve and contact you.';
-  m.scrollIntoView({behavior:'smooth',block:'center'});
-}
-// If page opened directly at #login, make sure section is visible on mobile
-if(location.hash==='#login'){setTimeout(()=>document.getElementById('login').scrollIntoView(),300);}
+// School Office standalone login is in office.js
